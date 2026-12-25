@@ -1,0 +1,11 @@
+config/koneksi.php
+
+# File bukti pembayaran pengguna
+uploads/pembayaran/*
+!uploads/pembayaran/.gitkeep
+
+# File sistem
+.DS_Store
+Thumbs.db
+
+database/db_kosku.sql

@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KosKu – Platform Sewa Kos-kosan Praktis & Terpercaya</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Header & Navigasi -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a class="logo" href="#/">
+        <span class="logo-icon">
+            <img src="icons/rumah.png" alt="Logo KosKu">
+            KosKu
+        </span>
+      </a>
+      <nav id="menu" class="nav-links"></nav>
+    </div>
+  </header>
+
+  <main id="app" class="container main-content"></main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-col">
+        <div class="footer-brand">
+            <img src="icons/rumah.png" alt="Logo KosKu">
+            KosKu
+        </div>
+        <p class="footer-desc">
+          Sistem informasi pencarian dan pemesanan kamar kos secara online. Mudah, transparan, dan langsung terhubung dengan pengelola kos.
+        </p>
+      </div>
+      <div class="footer-col">
+        <h4>Menu Utama</h4>
+        <ul>
+          <li><a href="#/">Beranda</a></li>
+          <li><a href="#/kos">Cari & Daftar Kos</a></li>
+          <li><a href="#/login">Masuk Akun</a></li>
+          <li><a href="#/daftar">Daftar Penyewa</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Kategori Kos</h4>
+        <ul>
+          <li><a href="#/kos?tipe=putra">Kos Putra</a></li>
+          <li><a href="#/kos?tipe=putri">Kos Putri</a></li>
+          <li><a href="#/kos?tipe=campur">Kos Campur</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Hubungi Kami</h4>
+        <ul class="contact-list">
+          <li>📍 Jl. Merdeka Belajar No. 45, Kota Madiun</li>
+          <li>📞 0812-3456-7890 (Admin KosKu)</li>
+          <li>✉️ bantuan@kosku.id</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <p>© 2026 KosKu – Sistem Informasi Sewa Kos-kosan.</p>
+      </div>
+    </div>
+  </footer>
+
+  <div id="toast"></div>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html> 
